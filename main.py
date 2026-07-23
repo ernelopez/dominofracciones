@@ -1,3 +1,5 @@
+#primera versión
+
 import pygame
 from fractions import Fraction
 
